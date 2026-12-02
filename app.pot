@@ -367,6 +367,42 @@ msgstr ""
 msgid "confirm.softDeleteWs"
 msgstr ""
 
+msgid "email.dataExportCompletedMessage"
+msgstr ""
+
+msgid "email.dataExportCompletedSubject"
+msgstr ""
+
+msgid "email.dataExportFailedContactAdmin"
+msgstr ""
+
+msgid "email.dataExportFailedMessage"
+msgstr ""
+
+msgid "email.dataExportFailedReason.file"
+msgstr ""
+
+msgid "email.dataExportFailedReason.processing"
+msgstr ""
+
+msgid "email.dataExportFailedReason.timeout"
+msgstr ""
+
+msgid "email.dataExportFailedReason.unexpected"
+msgstr ""
+
+msgid "email.dataExportFailedSubject"
+msgstr ""
+
+msgid "email.dearUserDataExport"
+msgstr ""
+
+msgid "email.downloadDataExportLinkText"
+msgstr ""
+
+msgid "email.downloadDataExportMessage"
+msgstr ""
+
 msgid "error.confirmPasswordEmpty"
 msgstr ""
 
@@ -380,6 +416,12 @@ msgid "error.emailRequired"
 msgstr ""
 
 msgid "error.importRowNumber"
+msgstr ""
+
+msgid "error.inactiveUser"
+msgstr ""
+
+msgid "error.incorrectEmailOrPassword"
 msgstr ""
 
 msgid "error.invalidEmail"
@@ -409,7 +451,13 @@ msgstr ""
 msgid "error.noMatchingWss"
 msgstr ""
 
+msgid "error.noPermissionsForThisResponseMode"
+msgstr ""
+
 msgid "error.noPermissionsSelected"
+msgstr ""
+
+msgid "error.noPermissionsToUpdateThatKindOfResponse"
 msgstr ""
 
 msgid "error.pageCodeNotFound"
@@ -451,6 +499,9 @@ msgstr ""
 msgid "error.projectSelectSitSurvey"
 msgstr ""
 
+msgid "error.responseNotFound"
+msgstr ""
+
 msgid "error.roleSelectName"
 msgstr ""
 
@@ -479,6 +530,9 @@ msgid "error.title"
 msgstr ""
 
 msgid "error.unauthorized"
+msgstr ""
+
+msgid "error.youCannotEditThisSurvey"
 msgstr ""
 
 msgid "false"
@@ -1000,6 +1054,21 @@ msgstr ""
 msgid "label.responseDraft"
 msgstr ""
 
+msgid "label.responseMode"
+msgstr ""
+
+msgid "label.responseMode.copy"
+msgstr ""
+
+msgid "label.responseMode.edit"
+msgstr ""
+
+msgid "label.responseMode.new"
+msgstr ""
+
+msgid "label.responseModePanel"
+msgstr ""
+
 msgid "label.responseNew"
 msgstr ""
 
@@ -1049,6 +1118,9 @@ msgid "label.selected"
 msgstr ""
 
 msgid "label.selectedFile"
+msgstr ""
+
+msgid "label.selectedResponse"
 msgstr ""
 
 msgid "label.showLess"
@@ -1159,6 +1231,9 @@ msgstr ""
 msgid "message.exportDuplicate"
 msgstr ""
 
+msgid "message.exportFailedReference"
+msgstr ""
+
 msgid "message.exportPreparing"
 msgstr ""
 
@@ -1192,6 +1267,15 @@ msgstr ""
 msgid "message.requestSubject"
 msgstr ""
 
+msgid "message.responseModeHelp"
+msgstr ""
+
+msgid "message.responseModeLocked"
+msgstr ""
+
+msgid "message.responseModePanel"
+msgstr ""
+
 msgid "message.responseSaved"
 msgstr ""
 
@@ -1223,6 +1307,18 @@ msgid "notif.dataExport"
 msgstr ""
 
 msgid "notif.dataExportCompleted"
+msgstr ""
+
+msgid "notif.dataExportFailedFile"
+msgstr ""
+
+msgid "notif.dataExportFailedProcessing"
+msgstr ""
+
+msgid "notif.dataExportFailedTimeout"
+msgstr ""
+
+msgid "notif.dataExportFailedUnexpected"
 msgstr ""
 
 msgid "pageTitle.accessRequest"
@@ -1693,6 +1789,18 @@ msgstr ""
 msgid "tooltip.hsduDataIncomplete"
 msgstr ""
 
+msgid "tooltip.hsduDraft"
+msgstr ""
+
+msgid "tooltip.hsduNew"
+msgstr ""
+
+msgid "tooltip.responseDraft"
+msgstr ""
+
+msgid "tooltip.responseNew"
+msgstr ""
+
 msgid "tooltip.softDeleteProject"
 msgstr ""
 
@@ -1700,6 +1808,39 @@ msgid "tooltip.softDeleteWs"
 msgstr ""
 
 msgid "true"
+msgstr ""
+
+msgid "validation.login.email_format"
+msgstr ""
+
+msgid "validation.login.email_max"
+msgstr ""
+
+msgid "validation.login.email_required"
+msgstr ""
+
+msgid "validation.login.email_string"
+msgstr ""
+
+msgid "validation.login.password_min"
+msgstr ""
+
+msgid "validation.login.password_required"
+msgstr ""
+
+msgid "validation.login.password_string"
+msgstr ""
+
+msgid "validation.response_form_config.mode_in"
+msgstr ""
+
+msgid "validation.response_form_config.selected_response_required"
+msgstr ""
+
+msgid "validation.update_survey.theme_array"
+msgstr ""
+
+msgid "validation.update_survey.theme_required"
 msgstr ""
 
 msgid "warning.deleteHsdu"
