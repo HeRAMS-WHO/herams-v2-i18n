@@ -1165,6 +1165,9 @@ msgstr ""
 msgid "message.exportSubmited"
 msgstr ""
 
+msgid "message.leaveWithoutSaving"
+msgstr ""
+
 msgid "message.projectAccessRequestSubject"
 msgstr ""
 
@@ -1193,6 +1196,9 @@ msgid "message.responseSaved"
 msgstr ""
 
 msgid "message.roleAdded"
+msgstr ""
+
+msgid "message.savedOnlyOnComplete"
 msgstr ""
 
 msgid "message.uploadingData"
