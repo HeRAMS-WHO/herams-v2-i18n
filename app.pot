@@ -58,10 +58,16 @@ msgstr ""
 msgid "button.deleteProject"
 msgstr ""
 
+msgid "button.disableClustering"
+msgstr ""
+
 msgid "button.emptyProject"
 msgstr ""
 
 msgid "button.emptyWs"
+msgstr ""
+
+msgid "button.enableClustering"
 msgstr ""
 
 msgid "button.exportCsv"
@@ -346,6 +352,9 @@ msgstr ""
 msgid "chartPage.waterSources"
 msgstr ""
 
+msgid "chartStatsLabel.undefined"
+msgstr ""
+
 msgid "confirm.deleteDashboard"
 msgstr ""
 
@@ -623,6 +632,9 @@ msgid "icon.viewUpdate"
 msgstr ""
 
 msgid "icon.viewUpdateHistory"
+msgstr ""
+
+msgid "key"
 msgstr ""
 
 msgid "label.accessibility"
