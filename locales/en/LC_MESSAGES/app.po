@@ -3,8 +3,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-17 12:55+0200\n"
-"PO-Revision-Date: 2026-11-10 12:37+0000\n"
-"Last-Translator: HeRAMS <herams@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-09 08:22+0000\n"
+"Last-Translator: Ionut BORITA <boritai@users.noreply.hosted.weblate.org>\n"
 "Language-Team: English <https://hosted.weblate.org/projects/herams-v2/"
 "platform/en/>\n"
 "Language: en\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 msgid "label.projectName"
 msgstr "Project name"
@@ -1802,3 +1802,188 @@ msgstr "Flag"
 
 msgid "tooltip.hsduDataIncomplete"
 msgstr "The latest HSDU update is missing answers to required questions"
+
+msgid "button.sendRegistrationLink"
+msgstr "Send registration link"
+
+msgid "email.dataExportCompletedMessage"
+msgstr ""
+"Your data export (:file_name) is ready. The file will be available until "
+":expire_at."
+
+msgid "email.dataExportCompletedSubject"
+msgstr "Your HeRAMS data export is ready"
+
+msgid "email.dataExportFailedContactAdmin"
+msgstr "Please contact an administrator and mention reference #:request_id."
+
+msgid "email.dataExportFailedMessage"
+msgstr ""
+"Unfortunately, your data export requested on :requested_at could not be "
+"completed."
+
+msgid "email.dataExportFailedReason.file"
+msgstr "Reason: the export file could not be created."
+
+msgid "email.dataExportFailedReason.processing"
+msgstr "Reason: an error occurred while processing the survey data."
+
+msgid "email.dataExportFailedReason.timeout"
+msgstr ""
+"Reason: the export took too long to complete. You can try again with a "
+"shorter date range or fewer questions."
+
+msgid "email.dataExportFailedReason.unexpected"
+msgstr "Reason: an unexpected error occurred."
+
+msgid "email.dataExportFailedSubject"
+msgstr "Your HeRAMS data export failed"
+
+msgid "email.dearUserDataExport"
+msgstr "Dear :name,"
+
+msgid "email.downloadDataExportLinkText"
+msgstr "Go to my notifications"
+
+msgid "email.downloadDataExportMessage"
+msgstr "You can download it from your notifications page."
+
+msgid "error.inactiveUser"
+msgstr "This account is not active. Contact your administrator."
+
+msgid "error.incorrectEmailOrPassword"
+msgstr "The email or password is incorrect."
+
+msgid "error.noPermissionsForThisResponseMode"
+msgstr "You do not have permission to open this response in this mode"
+
+msgid "error.noPermissionsToUpdateThatKindOfResponse"
+msgstr "You do not have permission to update this type of response"
+
+msgid "error.responseNotFound"
+msgstr "The selected response was not found"
+
+msgid "error.title"
+msgstr "Something went wrong"
+
+msgid "error.youCannotEditThisSurvey"
+msgstr "You do not have permission to edit this survey"
+
+msgid "label.learnMoreAbout"
+msgstr "Learn more about"
+
+msgid "label.responseMode"
+msgstr "Choose one of the options below:"
+
+msgid "label.responseMode.copy"
+msgstr "Add new response from a previous response"
+
+msgid "label.responseMode.edit"
+msgstr "Edit (correct) existing response"
+
+msgid "label.responseMode.new"
+msgstr "Add new response"
+
+msgid "label.responseModePanel"
+msgstr "Advanced options"
+
+msgid "label.selectedResponse"
+msgstr "Select previous update"
+
+msgid "link.backToLogin"
+msgstr "Back to login"
+
+msgid "link.createNewAccount"
+msgstr "Create new account"
+
+msgid "message.exportFailedReference"
+msgstr "Reference: #:id"
+
+msgid "message.leaveWithoutSaving"
+msgstr "You are leaving without saving"
+
+msgid "message.responseModeHelp"
+msgstr ""
+"By default the form is preloaded with the latest submitted response. Use \\"
+"\"Add new response from a previous response\\\" to start from another one, "
+"e.g. the\n"
+"  latest response from when the health facility was functioning."
+
+msgid "message.responseModeLocked"
+msgstr "The response has been saved, this option can no longer be changed"
+
+msgid "message.responseModePanel"
+msgstr ""
+"Expand to edit (correct) an existing response, or to start from a previous "
+"one"
+
+msgid "message.savedOnlyOnComplete"
+msgstr "It will be saved only when you press the Complete button"
+
+msgid "notif.dataExportFailedFile"
+msgstr ""
+"Data export failed: the export file could not be created. Please contact an "
+"administrator."
+
+msgid "notif.dataExportFailedProcessing"
+msgstr ""
+"Data export failed: an error occurred while processing the survey data. "
+"Please contact an administrator."
+
+msgid "notif.dataExportFailedTimeout"
+msgstr ""
+"Data export failed: the export took too long to complete. Try again with a "
+"shorter date range or fewer questions, or contact an administrator."
+
+msgid "notif.dataExportFailedUnexpected"
+msgstr ""
+"Data export failed: an unexpected error occurred. Please contact an "
+"administrator."
+
+msgid "title.userLogin"
+msgstr "User login"
+
+msgid "tooltip.hsduDraft"
+msgstr "Has draft updates, not submitted yet"
+
+msgid "tooltip.hsduNew"
+msgstr "Has an update submitted and dated within the past 48 hours"
+
+msgid "tooltip.responseDraft"
+msgstr "Draft update, not submitted yet"
+
+msgid "tooltip.responseNew"
+msgstr "Submitted update dated within the past 48 hours"
+
+msgid "validation.login.email_format"
+msgstr "This email address is not valid. Check it for typos."
+
+msgid "validation.login.email_max"
+msgstr "The email address is too long (255 characters at most)."
+
+msgid "validation.login.email_required"
+msgstr "Enter your email address."
+
+msgid "validation.login.email_string"
+msgstr "Enter a valid email address."
+
+msgid "validation.login.password_min"
+msgstr "The password is too short (at least 6 characters)."
+
+msgid "validation.login.password_required"
+msgstr "Enter your password."
+
+msgid "validation.login.password_string"
+msgstr "Enter a valid password."
+
+msgid "validation.response_form_config.mode_in"
+msgstr "The form mode must be new, edit or copy"
+
+msgid "validation.response_form_config.selected_response_required"
+msgstr "Select a previous update to edit or copy"
+
+msgid "validation.update_survey.theme_array"
+msgstr "The survey theme is not valid"
+
+msgid "validation.update_survey.theme_required"
+msgstr "The survey theme is required"
