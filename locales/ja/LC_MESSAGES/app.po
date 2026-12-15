@@ -1,2 +1,42 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"X-Generator: Weblate 2027.1.0.dev0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-16 07:51+0000\n"
+"Last-Translator: HeRAMS <herams@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/herams-v2/"
+"platform/ja/>\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "button.allNotif"
+msgstr "すべての通知"
+
+msgid "button.back"
+msgstr "戻る"
+
+msgid "button.close"
+msgstr "キャンセル"
+
+msgid "button.continue"
+msgstr "続ける"
+
+msgid "button.createAdminUpdate"
+msgstr "新しいアップデートを追加"
+
+msgid "button.createDashPage"
+msgstr "ページを追加"
+
+msgid "button.createHsdu"
+msgstr "HSDUを登録する"
+
+msgid "button.createProject"
+msgstr "プロジェクトを作成する"
+
+msgid "button.createRole"
+msgstr "役割を作成する"
+
+msgid "button.createSitUpdate"
+msgstr "状況調査の更新"
